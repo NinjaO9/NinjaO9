@@ -1,1 +1,2 @@
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=NinjaO9)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=NinjaO9&rank_icon=github&show_icons=true&include_all_commits=true&theme=radical)](https://github-stats-extended.vercel.app/api?username=NinjaO9&rank_icon=github&show_icons=true&include_all_commits=true&theme=radical)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=NinjaO9&layout=compact&langs_count=4&theme=radical)](https://github-stats-extended.vercel.app/api/top-langs?username=NinjaO9&layout=compact&langs_count=4&theme=radical)
